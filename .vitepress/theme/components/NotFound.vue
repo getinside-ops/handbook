@@ -42,13 +42,6 @@ const content = computed(() => {
           {{ content.contact }}
         </a>
       </div>
-
-      <div class="parcel-graphic">
-        <div class="box">
-          <div class="tape"></div>
-          <div class="label-box"></div>
-        </div>
-      </div>
     </div>
   </div>
 </template>
@@ -86,48 +79,6 @@ h1 {
   flex-wrap: wrap;
   gap: 12px;
   justify-content: center;
-  margin-bottom: 48px;
-}
-
-/* Graphic elements for "fun" factor */
-.parcel-graphic {
-  position: relative;
-  height: 120px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  opacity: 0.6;
-}
-
-.box {
-  width: 100px;
-  height: 80px;
-  background: #d4a373;
-  border: 2px solid rgba(0,0,0,0.1);
-  position: relative;
-  border-radius: 4px;
-  transform: rotate(-5deg);
-}
-
-.tape {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  right: 0;
-  height: 15px;
-  background: rgba(0,0,0,0.15);
-  transform: translateY(-50%);
-}
-
-.label-box {
-  position: absolute;
-  top: 15px;
-  right: 15px;
-  width: 25px;
-  height: 20px;
-  background: white;
-  opacity: 0.8;
-  border-radius: 2px;
 }
 
 @media (min-width: 768px) {
