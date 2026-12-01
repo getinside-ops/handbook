@@ -77,7 +77,7 @@ Une base clients établie, avec des relances e-mail en place, et un fichier d'au
 
 ## Format et production
 
-- **Format :** A5 sur papier 250 g, enveloppe blanche sans fenêtre, adresse imprimée dessus. Carte postale, enveloppe à vos couleurs et autres formats : sur devis.
+- **Format :** A5 paysage sur papier 250 g, enveloppe blanche sans fenêtre, adresse imprimée dessus. Carte postale, enveloppe à vos couleurs et autres formats : sur devis.
 - **Personnalisation :** prénom, éléments propres à la campagne, et en option code promo et QR code uniques par destinataire.
 - **Production :** impression en France, papier certifié FSC/PEFC.
 - **Volume minimum :** 500 courriers par campagne, ou par ensemble de campagnes regroupées sur la même semaine.

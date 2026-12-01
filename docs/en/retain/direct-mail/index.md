@@ -77,7 +77,7 @@ An established customer base with email follow-ups in place, and a file of at le
 
 ## Format and production
 
-- **Format:** A5 on 250 g paper, plain white envelope with no window, address printed on it. Postcard, envelope in your brand colors and other formats: on quote.
+- **Format:** A5 landscape on 250 g paper, plain white envelope with no window, address printed on it. Postcard, envelope in your brand colors and other formats: on quote.
 - **Personalization:** first name, campaign-specific elements, and optionally a unique promo code and QR code per recipient.
 - **Production:** printing in France, FSC/PEFC-certified paper.
 - **Minimum volume:** 500 mailings per campaign, or per set of campaigns grouped in the same week.
