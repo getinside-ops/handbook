@@ -25,6 +25,18 @@ keywords:
 | **Color Mode** | RGB |
 | **Maximum Weight** | 150 KB, recommended < **80 KB** for fast loading on mobile |
 
+<GiSchema caption="600 × 150 px banner: safe zone and clickable area.">
+<svg viewBox="0 0 560 230" role="img" aria-label="600 × 150 px banner: safe zone and clickable area." style="width:100%;height:auto;max-width:560px;font:13px sans-serif">
+<rect x="40" y="40" width="480" height="120" fill="#fff" stroke="#0c0c09" stroke-width="2"/>
+<rect x="48" y="48" width="464" height="104" fill="none" stroke="#0c0c09" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="64" y="96" font-size="22" font-weight="700" fill="#0c0c09">20€ off</text>
+<rect x="380" y="82" width="116" height="35" fill="#0c0c09"/><text x="438" y="104" text-anchor="middle" fill="#fff" font-size="13">Get the offer</text>
+<path d="M40 28h480" stroke="#0c0c09"/><text x="280" y="22" text-anchor="middle" fill="#0c0c09">600 px</text>
+<path d="M28 40v120" stroke="#0c0c09"/><text transform="translate(18 100) rotate(-90)" text-anchor="middle" fill="#0c0c09">150 px</text>
+<g fill="#0c0c09"><text x="40" y="186">Whole banner clickable (one URL)</text><text x="40" y="206">Safe zone: 10 px · Button: 44 px tall min.</text></g>
+</svg>
+</GiSchema>
+
 ## Animated GIFs
 
 :::warning First frame rule

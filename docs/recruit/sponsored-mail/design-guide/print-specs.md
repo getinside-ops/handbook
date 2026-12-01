@@ -30,6 +30,21 @@ Les contraintes à respecter pour une impression de qualité et un tracking perf
 - **Fond perdu : 2 mm obligatoire.** Image ou fond coloré débordent de 2 mm à l'extérieur du format fini, sur les quatre côtés. Sans cela, un liseré blanc apparaît après découpe.
 - **Zone tranquille : 3 mm.** Aucun texte, logo ou élément important à moins de 3 mm du bord intérieur, sous peine de rognage.
 
+<GiSchema caption="Format A6 : fond perdu, trait de coupe et zone tranquille.">
+<svg viewBox="0 0 560 340" role="img" aria-label="Format A6 : fond perdu, trait de coupe et zone tranquille." style="width:100%;height:auto;max-width:560px;font:13px sans-serif">
+<rect x="36" y="16" width="218" height="304" fill="#fcf758" opacity=".55"/>
+<rect x="40" y="20" width="210" height="296" fill="#fff" stroke="#0c0c09" stroke-width="2"/>
+<rect x="46" y="26" width="198" height="284" fill="none" stroke="#0c0c09" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="60" y="44" width="110" height="10" fill="#0c0c09"/><rect x="60" y="64" width="150" height="6" fill="#55554f"/><rect x="60" y="78" width="130" height="6" fill="#55554f"/>
+<rect x="196" y="262" width="28" height="28" fill="#fff" stroke="#0c0c09" stroke-width="2"/><path d="M200 266h8v8h-8zM212 266h8v4h-8zM200 278h4v8h-4zM208 280h12v6h-12z" fill="#0c0c09"/>
+<g stroke="#0c0c09" stroke-width="1.5"><path d="M254 16h30M254 320h30"/></g>
+<g fill="#0c0c09"><text x="290" y="20">Fond perdu +2 mm (fichier 109 × 152 mm)</text>
+<text x="290" y="120">Trait de coupe (fini 105 × 148 mm)</text><path d="M254 116H284" stroke="#0c0c09"/>
+<text x="290" y="200">Zone tranquille : 3 mm</text><path d="M244 196h40" stroke="#0c0c09" stroke-dasharray="3 3"/>
+<text x="290" y="276">QR code getinside</text><text x="290" y="294" fill="#55554f">14 × 14 mm min.</text><path d="M224 276h60" stroke="#0c0c09"/></g>
+</svg>
+</GiSchema>
+
 ## Fichiers & Colorimétrie
 
 | Critère | Spécification |

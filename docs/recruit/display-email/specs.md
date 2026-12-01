@@ -25,6 +25,18 @@ keywords:
 | **Mode colorimétrique** | RVB |
 | **Poids maximum** | 150 Ko, recommandé < **80 Ko** pour un chargement rapide sur mobile |
 
+<GiSchema caption="Bannière 600 × 150 px : zone de sécurité et zone cliquable.">
+<svg viewBox="0 0 560 230" role="img" aria-label="Bannière 600 × 150 px : zone de sécurité et zone cliquable." style="width:100%;height:auto;max-width:560px;font:13px sans-serif">
+<rect x="40" y="40" width="480" height="120" fill="#fff" stroke="#0c0c09" stroke-width="2"/>
+<rect x="48" y="48" width="464" height="104" fill="none" stroke="#0c0c09" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="64" y="96" font-size="22" font-weight="700" fill="#0c0c09">20 € offerts</text>
+<rect x="380" y="82" width="116" height="35" fill="#0c0c09"/><text x="438" y="104" text-anchor="middle" fill="#fff" font-size="13">J'en profite</text>
+<path d="M40 28h480" stroke="#0c0c09"/><text x="280" y="22" text-anchor="middle" fill="#0c0c09">600 px</text>
+<path d="M28 40v120" stroke="#0c0c09"/><text transform="translate(18 100) rotate(-90)" text-anchor="middle" fill="#0c0c09">150 px</text>
+<g fill="#0c0c09"><text x="40" y="186">Bannière entière cliquable (une seule URL)</text><text x="40" y="206">Zone de sécurité : 10 px · Bouton : 44 px de haut min.</text></g>
+</svg>
+</GiSchema>
+
 ## GIF animés
 
 :::warning Règle de la première frame
