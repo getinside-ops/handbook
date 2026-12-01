@@ -1,6 +1,6 @@
 ---
 title: Spécifications Techniques
-description: "Spécifications techniques d'impression des supports d'Insertion colis : formats A5 et A6, fond perdu, colorimétrie CMJN, QR code getinside dynamique, formats d'échantillons et check-list BAT."
+description: "Spécifications techniques d'impression des supports d'Insertion colis : formats A5 et A6, fond perdu, colorimétrie CMJN, QR code getinside dynamique et check-list BAT."
 keywords:
   - spécifications techniques
   - insertion colis
@@ -26,7 +26,6 @@ Les contraintes à respecter pour une impression de qualité et un tracking perf
 | :--- | :--- | :--- | :--- |
 | **A5** | 148 × 210 mm | **152 × 214 mm** | 3 mm internes |
 | **A6** | 105 × 148 mm | **109 × 152 mm** | 3 mm internes |
-| **Carte** | 105 × 148 mm | **109 × 152 mm** | Voir gabarit |
 
 - **Fond perdu : 2 mm obligatoire.** Image ou fond coloré débordent de 2 mm à l'extérieur du format fini, sur les quatre côtés. Sans cela, un liseré blanc apparaît après découpe.
 - **Zone tranquille : 3 mm.** Aucun texte, logo ou élément important à moins de 3 mm du bord intérieur, sous peine de rognage.
@@ -69,18 +68,6 @@ Vous **ne pouvez pas** utiliser un QR code généré par vos soins : intégrez l
 - **Un QR code par marque qui diffuse :** ne les mélangez pas. Le `.svg` est dans votre espace dès que la marque a validé votre proposition.
 - **Dynamique :** l'URL n'est pas gravée dans le motif. Modifiez la landing page depuis la plateforme, même après impression, pour corriger une erreur ou prolonger une offre.
 - **Tracking :** getinside mesure les scans. Pour suivre les **ventes** dans Google Analytics, ajoutez des UTM, par exemple `monsite.com?utm_source=getinside&utm_medium=sponsored-mail&utm_campaign=printemps`, et un **code promo unique** par marque qui diffuse.
-
-## Formats Échantillons (Sampling)
-
-| Format | Poids max | Développé max (H + l + L) |
-| :--- | :--- | :--- |
-| **Format S** | 15 g | 15 cm |
-| **Format M** | 100 g | 30 cm |
-| **Format L** | 450 g | 40 cm |
-
-:::info Option "Duo" (Format S)
-L'échantillon est collé sur un flyer A5 ou A6 par un point de **colle fugitive** (repositionnable), détachable sans abîmer le flyer. Prestation réalisée par des **Entreprises Adaptées (EA)**.
-:::
 
 ## Checklist BAT
 

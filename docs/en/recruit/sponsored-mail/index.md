@@ -12,7 +12,7 @@ keywords:
 
 # Parcel inserts
 
-Slip your offer (flyer, card, sample) into the parcels of affinity brands and reach your future customers where purchase decisions are made.
+Slip your offer (flyer, sample) into the parcels of affinity brands and reach your future customers where purchase decisions are made.
 
 ::: tip In short
 - You choose the brands that deliver your campaign, getinside handles printing, logistics and tracking.
@@ -77,17 +77,6 @@ Your offer is always inserted with a **non-competing** brand. Two competing offe
 | :--- | :--- | :--- |
 | **A5** | 148 × 210 mm | Standard, detailed offers |
 | **A6** | 105 × 148 mm | Compact, promo codes |
-| **Card** | 105 × 148 mm | Gift or loyalty card |
-
-| Sample | Max weight | Max developed |
-| :--- | :--- | :--- |
-| **S** | 15 g | 15 cm |
-| **M** | 100 g | 30 cm |
-| **L** | 450 g | 40 cm |
-
-:::tip Duo option: flyer + sample
-An S format sample can be attached to an A5/A6 flyer with a dot of fugitive (repositionable) glue, done by Adapted Enterprises (EA).
-:::
 
 ## Performance & ROI
 

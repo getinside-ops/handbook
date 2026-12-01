@@ -73,11 +73,17 @@
 .vp-doc details[open], .vp-doc .custom-block.details[open] { background: var(--color-brand) !important; }
 .vp-doc details summary, .custom-block.details summary { font-weight: 600; }
 
-/* Tableaux */
-.vp-doc table { border-radius: var(--radius-md); overflow: hidden; }
+/* Tableaux : border-collapse: separate, sinon le rayon des angles est ignoré */
+.vp-doc table { border-collapse: separate; border-spacing: 0; border: 1px solid var(--color-line); border-radius: var(--radius-md); }
+.vp-doc tr, .vp-doc tr:nth-child(2n) { background: transparent; border: 0; }
+.vp-doc td, .vp-doc th { border: 0; border-bottom: 1px solid var(--color-line); border-right: 1px solid var(--color-line); background: var(--color-white); }
 .vp-doc th { background: var(--color-muted); color: var(--color-ink); font-weight: 600; }
-.vp-doc tr { background: var(--color-white); border-top: 1px solid var(--color-line); }
-.vp-doc td, .vp-doc th { border-color: var(--color-line); }
+.vp-doc td:last-child, .vp-doc th:last-child { border-right: 0; }
+.vp-doc tbody tr:last-child td { border-bottom: 0; }
+.vp-doc thead tr:first-child th:first-child, .vp-doc tbody:first-child tr:first-child td:first-child { border-top-left-radius: calc(var(--radius-md) - 1px); }
+.vp-doc thead tr:first-child th:last-child, .vp-doc tbody:first-child tr:first-child td:last-child { border-top-right-radius: calc(var(--radius-md) - 1px); }
+.vp-doc tbody tr:last-child td:first-child { border-bottom-left-radius: calc(var(--radius-md) - 1px); }
+.vp-doc tbody tr:last-child td:last-child { border-bottom-right-radius: calc(var(--radius-md) - 1px); }
 
 /* Code */
 .vp-doc :not(pre) > code { background: var(--color-muted); color: var(--color-ink); border-radius: var(--radius-sm); }
