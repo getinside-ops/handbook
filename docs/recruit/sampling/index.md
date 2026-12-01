@@ -45,6 +45,14 @@ image: /images/gi-keyvisual.svg
   </div>
 </div>
 
+## Préparer vos échantillons
+
+- **Format :** choisissez un échantillon léger, plat ou facile à caler dans un colis. Un échantillon trop lourd ou fragile limite les marques qui peuvent le diffuser.
+- **Conditionnement :** emballage fermé, produit stable à température ambiante, mentions légales et date limite lisibles.
+- **Accompagnement :** un flyer ou une carte avec votre offre, un code promo unique et un QR code, pour relier l'échantillon à l'achat.
+- **Livraison :** à l'adresse et aux dates convenues avec la marque qui diffuse. Elle confirme la réception sur la plateforme.
+- **Mesure :** suivez les scans du QR code et l'usage du code promo. Voir [Analytics](/recruit/analytics).
+
 ## Exemples de résultats
 
 - **Beauté, Santé & Bien-être** : 30 000 échantillons distribués, 65 000 contacts touchés.

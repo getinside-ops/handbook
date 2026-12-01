@@ -21,7 +21,7 @@ L'insertion colis a sa place dans une stratégie marketing responsable : le supp
 
 <div class="gi-cert-row">
   <div class="gi-cert-item">
-    <span class="gi-cert-icon"><img :src="withBase('/images/certifications/OIP.6XJpYenr7zKgRXCXorsg7wHaHa.webp')" alt="FSC" class="gi-cert-logo"><img :src="withBase('/images/certifications/logo-PEFC.png')" alt="PEFC" class="gi-cert-logo"></span>
+    <span class="gi-cert-icon"><img :src="withBase('/images/certifications/logo-fsc.webp')" alt="FSC" class="gi-cert-logo"><img :src="withBase('/images/certifications/logo-PEFC.png')" alt="PEFC" class="gi-cert-logo"></span>
     <strong>FSC / PEFC</strong>
   </div>
   <div class="gi-cert-item">

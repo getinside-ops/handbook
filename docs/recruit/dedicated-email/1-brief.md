@@ -29,6 +29,31 @@ Vous fournissez la matière première que la marque qui diffuse votre campagne t
 N'imposez pas de charte stricte : la marque qui diffuse connaît sa communauté. L'objectif est une recommandation, pas une publicité. Un email 100 % à vos couleurs, sans mention du partenaire, augmente les désabonnements et fait chuter la performance.
 :::
 
+## Trame de brief à copier
+
+Préparez ces points avant d'ouvrir le formulaire :
+
+| Rubrique | À renseigner |
+| :--- | :--- |
+| **Objectif** | Ce que vous attendez : premières commandes, inscriptions, téléchargements |
+| **Offre** | Valeur monétaire, conditions, durée de validité |
+| **Code promo** | Un code unique pour cette campagne, par exemple `MERCI20` |
+| **Cible** | Profil des clients que vous voulez toucher, zones géographiques éventuelles |
+| **Message** | Trois arguments maximum, ton de la marque, mentions obligatoires |
+| **Lien de destination** | Landing page adaptée au mobile |
+| **Suivi** | Paramètres UTM sur l'URL, par exemple `utm_source=emailing-dedie` |
+| **Contacts** | Une personne pour valider le BAT, avec un suppléant |
+
+## Exemples d'objets d'email
+
+Ces exemples illustrent la méthode : bénéfice d'abord, ton de recommandation, pas de majuscules criardes. Adaptez-les à votre marque.
+
+- *Un cadeau de bienvenue de la part de [Marque diffusante]* : met le bénéfice en tête.
+- *20 € offerts pour découvrir [Votre marque]* : valeur monétaire lisible.
+- *Notre partenaire [Votre marque] vous offre sa première commande* : recommandation claire.
+
+Évitez les objets trop longs (au-delà de 50 caractères, ils sont coupés sur mobile) et les promesses que l'offre ne tient pas.
+
 ## Et ensuite ?
 
 L'équipe getinside configure la campagne et notifie la marque qui diffuse votre campagne pour démarrer la création.
