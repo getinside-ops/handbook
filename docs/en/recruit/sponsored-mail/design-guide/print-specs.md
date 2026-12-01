@@ -14,12 +14,6 @@ keywords:
 
 The constraints to respect for quality printing and high-performance tracking.
 
-::: tip In short
-- CMYK file (FOGRA39), 300 DPI, **2 mm bleed**, **3 mm safe zone**.
-- getinside `.svg` QR code mandatory, **14 × 14 mm minimum**, one per delivering brand.
-- 250 to 300 g/m² matte or semi-matte coated paper, no lamination.
-:::
-
 ## Paper Formats
 
 | Format | Finished (cut) | File (with bleed) | Safe zone |

@@ -14,12 +14,6 @@ keywords:
 
 Au déballage, votre flyer a moins de 3 secondes pour convaincre.
 
-::: tip En bref
-- Quatre étapes : stratégie, création, légal, puis BAT validé par getinside avant toute impression.
-- Six mécaniques, toutes avec un QR code. L'offre décide : valeur monétaire, valable 3 mois minimum, code promo unique par marque qui diffuse.
-- Le scan se fait sur smartphone : landing page responsive, rapide et simple.
-:::
-
 ## Exemples de créa
 
 Les flyers qui performent, en un coup d'œil. Parcourez le deck ici, en plein écran ou dans un nouvel onglet. Plus de campagnes sur [getinside.fr](https://www.getinside.fr/).

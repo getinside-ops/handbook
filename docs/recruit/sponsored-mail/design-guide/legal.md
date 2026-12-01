@@ -14,12 +14,6 @@ keywords:
 
 Toute publicité imprimée engage votre responsabilité. Ces éléments sont obligatoires sur chaque flyer : leur absence bloque la validation du BAT.
 
-::: tip En bref
-- 4 blocs universels sur tous les flyers : identification de votre marque, logos Triman et getinside, mention d'impression getinside si applicable, CGV de l'offre.
-- Selon votre secteur (alcool, finance, jeux d'argent...), une mention sectorielle s'ajoute.
-- Une landing page qui collecte des données doit respecter le RGPD.
-:::
-
 ## Mentions Universelles
 
 Ces 4 blocs s'appliquent à **toutes les marques**, quel que soit le secteur.

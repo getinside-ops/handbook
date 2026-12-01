@@ -14,12 +14,6 @@ keywords:
 
 Any printed advertising engages your responsibility. These elements are mandatory on every flyer: their absence blocks Proof (BAT) validation.
 
-::: tip In short
-- 4 universal blocks on every flyer: your brand identification, Triman and getinside logos, the getinside printing notice if applicable, offer T&Cs.
-- Depending on your sector (alcohol, finance, gambling...), a sector-specific notice is added.
-- A landing page that collects data must comply with GDPR.
-:::
-
 ## Universal Notices
 
 These 4 blocks apply to **all brands**, regardless of the sector.

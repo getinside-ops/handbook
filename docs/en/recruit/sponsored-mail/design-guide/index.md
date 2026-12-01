@@ -14,12 +14,6 @@ keywords:
 
 At unboxing, your flyer has less than 3 seconds to convince.
 
-::: tip In short
-- Four steps: strategy, creative, legal, then a Proof (BAT) validated by getinside before any printing.
-- Six mechanics, all with a QR code. The offer decides: monetary value, valid for at least 3 months, a unique promo code per delivering brand.
-- Scanning happens on a smartphone: a responsive, fast and simple landing page.
-:::
-
 ## Creative Examples
 
 The flyers that perform, at a glance. Browse the deck here, full screen or in a new tab. More campaigns on [getinside.fr](https://www.getinside.fr/).
