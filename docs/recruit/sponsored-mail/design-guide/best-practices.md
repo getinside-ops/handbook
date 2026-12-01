@@ -13,12 +13,6 @@ keywords:
 
 Les [spécifications techniques](./print-specs) et les [mentions légales](./legal) rendent votre flyer **conforme**. Cette page le rend **efficace** : chaque élément doit pousser le lecteur vers une seule action.
 
-::: tip En bref
-- Le lecteur balaie le flyer en Z : accroche bénéfice, promesse, preuve, offre, puis une seule action, le QR code, en bas à droite.
-- Le recto convainc, le verso rassure et informe. Peu d'éléments, un seul point focal.
-- Testez une seule variable à la fois et renouvelez la création environ chaque trimestre.
-:::
-
 ---
 
 ## La hiérarchie du message

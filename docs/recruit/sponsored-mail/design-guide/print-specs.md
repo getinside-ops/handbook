@@ -14,12 +14,6 @@ keywords:
 
 Les contraintes à respecter pour une impression de qualité et un tracking performant.
 
-::: tip En bref
-- Fichier CMJN (FOGRA39), 300 DPI, **2 mm de fond perdu**, **3 mm de zone tranquille**.
-- QR code getinside `.svg` obligatoire, **14 × 14 mm minimum**, un par marque qui diffuse.
-- Papier 250 à 300 g/m² couché mat ou demi-mat, sans pelliculage.
-:::
-
 ## Formats Papier
 
 | Format | Fini (découpé) | Fichier (avec fond perdu) | Zone tranquille |
