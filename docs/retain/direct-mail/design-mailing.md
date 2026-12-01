@@ -23,6 +23,12 @@ image: /images/gi-keyvisual.svg
 
 Le studio est l'équipe création de getinside. Transmettez-lui un brief : l'offre, le code promo, la cible et vos éléments de marque (logo, couleurs, polices). Le studio réalise les visuels, configure les champs, prépare le BAT de chaque version et paramètre le modèle de mailing, rattaché à votre fichier par un code opération unique (l'identifiant de votre campagne). Écrivez à [studio@getinside.fr](mailto:studio@getinside.fr).
 
+## Exemples de courriers
+
+Quatre campagnes en courrier adressé, recto et verso. Parcourez le deck ici, en plein écran ou dans un nouvel onglet.
+
+<GiDeck id="147P4sxG6OFSjb1WVsLeq4WInMHV_g0KA3sqynLqhlwQ" title="Inspirations créatives, courrier adressé" />
+
 ## Créer vous-même
 
 - **Format :** A5, 148 × 210 mm, papier 250 g/m², enveloppe blanche sans fenêtre, adresse imprimée dessus. Autres formats, enveloppe à vos couleurs : sur devis.

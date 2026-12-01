@@ -23,6 +23,12 @@ image: /images/gi-keyvisual.svg
 
 The studio is getinside's creative team. Send it a brief: the offer, the promo code, the target and your brand elements (logo, colors, fonts). The studio produces the visuals, sets up the fields, prepares the proof for each version and configures the mailing template, linked to your file through a unique operation code (the identifier of your campaign). Write to [studio@getinside.fr](mailto:studio@getinside.fr).
 
+## Mailing examples
+
+Four direct mail campaigns, front and back. Browse the deck here, full screen or in a new tab.
+
+<GiDeck id="147P4sxG6OFSjb1WVsLeq4WInMHV_g0KA3sqynLqhlwQ" title="Creative inspirations, direct mail" />
+
 ## Create it yourself
 
 - **Format:** A5, 148 × 210 mm, 250 g/m² paper, plain white envelope with no window, address printed on it. Other formats, envelope in your brand colors: on quote.
