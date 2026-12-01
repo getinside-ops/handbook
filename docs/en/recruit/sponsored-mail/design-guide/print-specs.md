@@ -1,6 +1,6 @@
 ---
 title: Technical Specifications
-description: "Print technical specifications for Parcel insert materials: A5 and A6 formats, bleed, CMYK color mode, dynamic getinside QR code, sample formats and proof (BAT) checklist."
+description: "Print technical specifications for Parcel insert materials: A5 and A6 formats, bleed, CMYK color mode, dynamic getinside QR code and proof (BAT) checklist."
 keywords:
   - technical specifications
   - parcel inserts
@@ -20,7 +20,6 @@ The constraints to respect for quality printing and high-performance tracking.
 | :--- | :--- | :--- | :--- |
 | **A5** | 148 × 210 mm | **152 × 214 mm** | 3 mm internal |
 | **A6** | 105 × 148 mm | **109 × 152 mm** | 3 mm internal |
-| **Card** | 105 × 148 mm | **109 × 152 mm** | See template |
 
 - **Bleed: 2 mm mandatory.** Image or colored background extends 2 mm outside the finished format, on all four sides. Without it, a white border appears after cutting.
 - **Safe zone: 3 mm.** No text, logo, or important element less than 3 mm from the inner edge, or it risks being cropped.
@@ -63,18 +62,6 @@ You **cannot** use a QR code you generated yourself: integrate the **`.svg`** fi
 - **One QR code per delivering brand:** do not mix them. The `.svg` is in your workspace once the brand has approved your proposal.
 - **Dynamic:** the URL is not engraved in the pattern. Change the landing page from the platform, even after printing, to correct an error or extend an offer.
 - **Tracking:** getinside measures scans. To track **sales** in Google Analytics, add UTMs, for example `mysite.com?utm_source=getinside&utm_medium=sponsored-mail&utm_campaign=spring`, and a **unique promo code** per delivering brand.
-
-## Sample Formats (Sampling)
-
-| Format | Max weight | Max developed (H + W + L) |
-| :--- | :--- | :--- |
-| **Format S** | 15 g | 15 cm |
-| **Format M** | 100 g | 30 cm |
-| **Format L** | 450 g | 40 cm |
-
-:::info "Duo" option (Format S)
-The sample is glued to an A5 or A6 flyer with a dot of **fugitive glue** (repositionable), detachable without damaging the flyer. Service performed by **Adapted Enterprises (EA)**.
-:::
 
 ## Proof (BAT) Checklist
 

@@ -12,7 +12,7 @@ keywords:
 
 # Insertion colis
 
-Glissez votre offre (flyer, carte, échantillon) dans les colis de marques affinitaires et touchez vos futurs clients là où les décisions d'achat se prennent.
+Glissez votre offre (flyer, échantillon) dans les colis de marques affinitaires et touchez vos futurs clients là où les décisions d'achat se prennent.
 
 ::: tip En bref
 - Vous choisissez les marques qui diffusent votre campagne, getinside gère impression, logistique et suivi.
@@ -77,17 +77,6 @@ Votre offre est toujours insérée chez une marque **non concurrente**. Dans un 
 | :--- | :--- | :--- |
 | **A5** | 148 × 210 mm | Standard, offres détaillées |
 | **A6** | 105 × 148 mm | Compact, codes promo |
-| **Carte** | 105 × 148 mm | Carte cadeau ou fidélité |
-
-| Échantillon | Poids max | Développé max |
-| :--- | :--- | :--- |
-| **S** | 15 g | 15 cm |
-| **M** | 100 g | 30 cm |
-| **L** | 450 g | 40 cm |
-
-:::tip Option Duo : flyer + échantillon
-Un échantillon format S peut être fixé sur un flyer A5/A6 par un point de colle fugitive (repositionnable), réalisé par des Entreprises Adaptées (EA).
-:::
 
 ## Performances et ROI
 
