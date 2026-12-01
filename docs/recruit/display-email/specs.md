@@ -25,16 +25,16 @@ keywords:
 | **Mode colorimétrique** | RVB |
 | **Poids maximum** | 150 Ko, recommandé < **80 Ko** pour un chargement rapide sur mobile |
 
-<GiSchema caption="Bannière 600 × 150 px : zone cliquable, zone de sécurité et bouton.">
-<svg viewBox="0 0 700 410" role="img" aria-label="Bannière 600 × 150 px : zone cliquable, zone de sécurité et bouton." style="width:100%;height:auto;font-family:sans-serif">
-<rect x="40" y="50" width="620" height="155" fill="#fff" stroke="#0c0c09" stroke-width="3"/>
-<rect x="56" y="66" width="588" height="123" fill="none" stroke="#0c0c09" stroke-width="2" stroke-dasharray="7 5"/>
-<text x="80" y="140" font-size="32" font-weight="700" fill="#0c0c09">20 € offerts</text>
-<rect x="450" y="110" width="170" height="52" fill="#0c0c09"/><text x="535" y="143" text-anchor="middle" font-size="19" fill="#fff">J'en profite</text>
-<text x="350" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0c0c09">600 px</text>
-<text transform="translate(22 128) rotate(-90)" text-anchor="middle" font-size="20" font-weight="700" fill="#0c0c09">150 px</text>
-<circle cx="40" cy="50" r="15" fill="#0c0c09"/><text x="40" y="56" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text><circle cx="130" cy="66" r="15" fill="#0c0c09"/><text x="130" y="72" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text><circle cx="450" cy="110" r="15" fill="#0c0c09"/><text x="450" y="116" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text>
-<circle cx="64" cy="250" r="15" fill="#0c0c09"/><text x="64" y="256" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text><text x="94" y="249" font-size="21" font-weight="700" fill="#0c0c09">Zone cliquable</text><text x="94" y="272" font-size="18" fill="#3d3d38">toute la bannière, une seule URL</text><circle cx="64" cy="306" r="15" fill="#0c0c09"/><text x="64" y="312" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text><text x="94" y="305" font-size="21" font-weight="700" fill="#0c0c09">Zone de sécurité</text><text x="94" y="328" font-size="18" fill="#3d3d38">10 px depuis les bords</text><circle cx="64" cy="362" r="15" fill="#0c0c09"/><text x="64" y="368" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text><text x="94" y="361" font-size="21" font-weight="700" fill="#0c0c09">Bouton</text><text x="94" y="384" font-size="18" fill="#3d3d38">44 px de haut minimum</text>
+<GiSchema caption="Bannière 600 × 150 px : zone de sécurité et bouton.">
+<svg viewBox="0 0 700 300" role="img" aria-label="Bannière 600 × 150 px : zone de sécurité et bouton." style="width:100%;height:auto;font-family:sans-serif">
+<text x="350" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#0c0c09">600 px</text>
+<text transform="translate(24 128) rotate(-90)" text-anchor="middle" font-size="19" font-weight="700" fill="#0c0c09">150 px</text>
+<rect x="50" y="44" width="600" height="150" fill="#fff" stroke="#0c0c09" stroke-width="3"/>
+<rect x="60" y="54" width="580" height="130" fill="none" stroke="#3b5bdb" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="84" y="130" font-size="32" font-weight="700" fill="#0c0c09">20 € offerts</text>
+<rect x="462" y="92" width="170" height="44" fill="#f4f4f0" stroke="#55554f" stroke-width="2" stroke-dasharray="5 4"/><rect x="470" y="96" width="154" height="36" fill="#0c0c09"/><text x="547" y="121" text-anchor="middle" font-size="18" fill="#fff">J'en profite</text>
+<line x1="50" y1="227" x2="76" y2="227" stroke="#3b5bdb" stroke-width="2.4" stroke-dasharray="6 4"/><text x="84" y="232" font-size="17" fill="#0c0c09">Zone de sécurité 10 px</text><line x1="300" y1="227" x2="326" y2="227" stroke="#55554f" stroke-width="2.4" stroke-dasharray="6 4"/><text x="334" y="232" font-size="17" fill="#0c0c09">Bouton 44 px min.</text>
+<text x="50" y="268" font-size="17" fill="#0c0c09">Toute la bannière est cliquable (une seule URL)</text>
 </svg>
 </GiSchema>
 
