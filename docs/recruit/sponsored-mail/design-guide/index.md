@@ -20,9 +20,11 @@ Au déballage, votre flyer a moins de 3 secondes pour convaincre.
 - Le scan se fait sur smartphone : landing page responsive, rapide et simple.
 :::
 
-## Meilleures campagnes
+## Exemples de créa
 
-Les meilleures campagnes d'insertion colis sont présentées sur [getinside.fr](https://www.getinside.fr/).
+Les flyers qui performent, en un coup d'œil. Parcourez le deck ici, en plein écran ou dans un nouvel onglet. Plus de campagnes sur [getinside.fr](https://www.getinside.fr/).
+
+<GiDeck id="1RyaL4jWosPi4_xXpgvCKxgC5ZEyxbi4n7uLNyANY5vw" title="Exemples de créa" />
 
 ---
 
@@ -127,7 +129,7 @@ Votre espace getinside affiche les scans QR en temps réel et les volumes insér
 
 ## Ressources
 
-- **[Exemples & Inspirations](https://docs.google.com/presentation/d/1pHOKuOtkHXMaKd0qxng7XgF4oS-cjOBe9EtF3b-6XzU/edit){target="_blank"}** : campagnes réussies.
+- **[Exemples & Inspirations](https://docs.google.com/presentation/d/1RyaL4jWosPi4_xXpgvCKxgC5ZEyxbi4n7uLNyANY5vw/edit){target="_blank"}** : campagnes réussies.
 - **[Gabarits .ai/.pdf](https://drive.google.com/drive/folders/1rbTKAXw8z-8xoy-_PhK9ICL_zb9do7xe){target="_blank"}** : A5 et A6, fond perdu pré-tracé.
 - **[Logos Obligatoires](https://drive.google.com/drive/folders/1ORm6uAhsIWCCFWhOl-NjO4tKfiGQdLNy){target="_blank"}** : logo getinside, Triman, Info-tri (Loi AGEC).
 - **[Check-list BAT](./print-specs#checklist-bat)** : à compléter avant chaque soumission.

@@ -20,9 +20,11 @@ At unboxing, your flyer has less than 3 seconds to convince.
 - Scanning happens on a smartphone: a responsive, fast and simple landing page.
 :::
 
-## Best Performing Campaigns
+## Creative Examples
 
-The best parcel insert campaigns are showcased on [getinside.fr](https://www.getinside.fr/).
+The flyers that perform, at a glance. Browse the deck here, full screen or in a new tab. More campaigns on [getinside.fr](https://www.getinside.fr/).
+
+<GiDeck id="1RyaL4jWosPi4_xXpgvCKxgC5ZEyxbi4n7uLNyANY5vw" title="Creative examples" />
 
 ---
 
@@ -127,7 +129,7 @@ Your getinside workspace shows QR scans in real time and inserted volumes (updat
 
 ## Resources
 
-- **[Examples & Inspirations](https://docs.google.com/presentation/d/1pHOKuOtkHXMaKd0qxng7XgF4oS-cjOBe9EtF3b-6XzU/edit){target="_blank"}**: successful campaigns.
+- **[Examples & Inspirations](https://docs.google.com/presentation/d/1RyaL4jWosPi4_xXpgvCKxgC5ZEyxbi4n7uLNyANY5vw/edit){target="_blank"}**: successful campaigns.
 - **[.ai/.pdf Templates](https://drive.google.com/drive/folders/1rbTKAXw8z-8xoy-_PhK9ICL_zb9do7xe){target="_blank"}**: A5 and A6, pre-drawn bleed.
 - **[Mandatory Logos](https://drive.google.com/drive/folders/1ORm6uAhsIWCCFWhOl-NjO4tKfiGQdLNy){target="_blank"}**: getinside logo, Triman, Sorting info (AGEC Law).
 - **[Proof (BAT) Checklist](./print-specs#proof-bat-checklist)**: to be completed before each submission.
