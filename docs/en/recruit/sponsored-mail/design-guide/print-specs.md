@@ -30,18 +30,15 @@ The constraints to respect for quality printing and high-performance tracking.
 - **Bleed: 2 mm mandatory.** Image or colored background extends 2 mm outside the finished format, on all four sides. Without it, a white border appears after cutting.
 - **Safe zone: 3 mm.** No text, logo, or important element less than 3 mm from the inner edge, or it risks being cropped.
 
-<GiSchema caption="A6 format: bleed, cut line and safe zone.">
-<svg viewBox="0 0 560 340" role="img" aria-label="A6 format: bleed, cut line and safe zone." style="width:100%;height:auto;max-width:560px;font:13px sans-serif">
-<rect x="36" y="16" width="218" height="304" fill="#fcf758" opacity=".55"/>
-<rect x="40" y="20" width="210" height="296" fill="#fff" stroke="#0c0c09" stroke-width="2"/>
-<rect x="46" y="26" width="198" height="284" fill="none" stroke="#0c0c09" stroke-width="1.5" stroke-dasharray="5 4"/>
-<rect x="60" y="44" width="110" height="10" fill="#0c0c09"/><rect x="60" y="64" width="150" height="6" fill="#55554f"/><rect x="60" y="78" width="130" height="6" fill="#55554f"/>
-<rect x="196" y="262" width="28" height="28" fill="#fff" stroke="#0c0c09" stroke-width="2"/><path d="M200 266h8v8h-8zM212 266h8v4h-8zM200 278h4v8h-4zM208 280h12v6h-12z" fill="#0c0c09"/>
-<g stroke="#0c0c09" stroke-width="1.5"><path d="M254 16h30M254 320h30"/></g>
-<g fill="#0c0c09"><text x="290" y="20">Bleed +2 mm (file 109 × 152 mm)</text>
-<text x="290" y="120">Cut line (finished 105 × 148 mm)</text><path d="M254 116H284" stroke="#0c0c09"/>
-<text x="290" y="200">Safe zone: 3 mm</text><path d="M244 196h40" stroke="#0c0c09" stroke-dasharray="3 3"/>
-<text x="290" y="276">getinside QR code</text><text x="290" y="294" fill="#55554f">14 × 14 mm min.</text><path d="M224 276h60" stroke="#0c0c09"/></g>
+<GiSchema caption="A6 format: bleed, cut line and safe zone (indicative diagram, bleed enlarged).">
+<svg viewBox="0 0 600 420" role="img" aria-label="A6 format: bleed, cut line and safe zone (indicative diagram, bleed enlarged)." style="width:100%;height:auto;font-family:sans-serif">
+<rect x="20" y="26" width="256" height="352" fill="#fcf758"/>
+<rect x="36" y="42" width="224" height="320" fill="#fff" stroke="#0c0c09" stroke-width="3"/>
+<rect x="52" y="58" width="192" height="288" fill="none" stroke="#0c0c09" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="68" y="78" width="110" height="14" fill="#0c0c09"/><rect x="68" y="104" width="150" height="8" fill="#8a8a82"/><rect x="68" y="122" width="126" height="8" fill="#8a8a82"/>
+<rect x="190" y="288" width="44" height="44" fill="#fff" stroke="#0c0c09" stroke-width="3"/><path d="M196 294h14v14h-14zM216 294h12v6h-12zM196 314h6v12h-6zM208 318h20v8h-20z" fill="#0c0c09"/>
+<circle cx="28" cy="34" r="15" fill="#0c0c09"/><text x="28" y="40" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text><circle cx="36" cy="200" r="15" fill="#0c0c09"/><text x="36" y="206" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text><circle cx="52" cy="150" r="15" fill="#0c0c09"/><text x="52" y="156" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text><circle cx="168" cy="310" r="15" fill="#0c0c09"/><text x="168" y="316" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">4</text>
+<circle cx="312" cy="70" r="15" fill="#0c0c09"/><text x="312" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text><text x="342" y="69" font-size="21" font-weight="700" fill="#0c0c09">Bleed: 2 mm</text><text x="342" y="92" font-size="18" fill="#3d3d38">file 109 × 152 mm</text><circle cx="312" cy="156" r="15" fill="#0c0c09"/><text x="312" y="162" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text><text x="342" y="155" font-size="21" font-weight="700" fill="#0c0c09">Cut line</text><text x="342" y="178" font-size="18" fill="#3d3d38">finished 105 × 148 mm</text><circle cx="312" cy="242" r="15" fill="#0c0c09"/><text x="312" y="248" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text><text x="342" y="241" font-size="21" font-weight="700" fill="#0c0c09">Safe zone: 3 mm</text><text x="342" y="264" font-size="18" fill="#3d3d38">no text or logo beyond</text><circle cx="312" cy="328" r="15" fill="#0c0c09"/><text x="312" y="334" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">4</text><text x="342" y="327" font-size="21" font-weight="700" fill="#0c0c09">getinside QR code</text><text x="342" y="350" font-size="18" fill="#3d3d38">14 × 14 mm minimum</text>
 </svg>
 </GiSchema>
 
