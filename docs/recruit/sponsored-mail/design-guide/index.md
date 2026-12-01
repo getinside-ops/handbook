@@ -28,6 +28,20 @@ Les flyers qui performent, en un coup d'œil. Parcourez le deck ici, en plein é
 
 ---
 
+## Spécifications d'impression
+
+Avant d'envoyer votre fichier, vérifiez l'essentiel :
+
+| Point | À respecter |
+| :--- | :--- |
+| **Fichier** | CMJN (FOGRA39), 300 DPI, **2 mm de fond perdu**, **3 mm de zone tranquille** |
+| **QR code** | `.svg` getinside obligatoire, **14 × 14 mm minimum**, un par marque qui diffuse |
+| **Papier** | 250 à 300 g/m² couché mat ou demi-mat, sans pelliculage |
+
+[Toutes les spécifications techniques](./print-specs) · [Check-list BAT](./print-specs#checklist-bat)
+
+---
+
 ## Process de validation
 
 <div class="gi-step">

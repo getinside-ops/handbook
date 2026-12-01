@@ -59,6 +59,7 @@ const recruit: Node[] = [
     items: [
       intro('/recruit/sponsored-mail/'),
       link('Guide de création', 'Design Guide', '/recruit/sponsored-mail/design-guide/'),
+      link('Spécifications d\'impression', 'Print Specs', '/recruit/sponsored-mail/design-guide/print-specs'),
     ],
   },
   { fr: 'Échantillonnage', en: 'Sampling', dot: 'echantillon', link: '/recruit/sampling/' },

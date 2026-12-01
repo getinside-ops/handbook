@@ -28,6 +28,20 @@ The flyers that perform, at a glance. Browse the deck here, full screen or in a 
 
 ---
 
+## Print Specs
+
+Before sending your file, check the essentials:
+
+| Item | Requirement |
+| :--- | :--- |
+| **File** | CMYK (FOGRA39), 300 DPI, **2 mm bleed**, **3 mm safe zone** |
+| **QR code** | getinside `.svg` mandatory, **14 × 14 mm minimum**, one per delivering brand |
+| **Paper** | 250 to 300 g/m² matte or semi-matte coated paper, no lamination |
+
+[Full technical specifications](./print-specs) · [Proof (BAT) checklist](./print-specs#proof-bat-checklist)
+
+---
+
 ## Validation Process
 
 <div class="gi-step">
