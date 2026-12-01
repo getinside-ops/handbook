@@ -45,6 +45,14 @@ image: /images/gi-keyvisual.svg
   </div>
 </div>
 
+## Preparing your samples
+
+- **Format:** choose a light, flat sample that is easy to wedge into a parcel. A heavy or fragile sample limits which brands can deliver it.
+- **Packaging:** sealed packaging, a product that is stable at room temperature, legal mentions and expiry date readable.
+- **Companion:** a flyer or card with your offer, a unique promo code and a QR code, to link the sample to the purchase.
+- **Delivery:** to the address and on the dates agreed with the delivering brand. It confirms receipt on the platform.
+- **Measurement:** track QR code scans and promo code use. See [Analytics](/en/recruit/analytics).
+
 ## Example results
 
 - **Beauty, Health & Wellness**: 30,000 samples distributed, 65,000 contacts reached.

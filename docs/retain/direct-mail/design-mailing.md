@@ -63,6 +63,13 @@ Chaque élément personnalisé du visuel correspond à une colonne de votre fich
 - **QR code unique :** un QR code par destinataire. getinside crée la liste des URL uniques, vous ne générez pas les QR codes.
 - **Code promo unique :** un code de réduction différent par destinataire. Vous créez un code par destinataire dans votre boutique ou votre CRM (beaucoup d'outils le font en masse), puis vous les ajoutez au fichier dans une colonne dédiée, avant de le transmettre. getinside ne les génère pas.
 
+### Conformité et lisibilité postale
+
+- **Adresse :** elle est imprimée sur l'enveloppe, pas sur le courrier. Ne la reproduisez pas dans la création.
+- **Désabonnement :** le droit d'opposition doit rester simple à exercer. Reprenez le moyen indiqué dans votre dispositif.
+- **Mentions :** offre, durée de validité et conditions lisibles, sans caractères trop petits.
+- **Plis retournés (PND) :** un fichier propre limite les retours. Contrôlez les adresses avant l'envoi, voir [préparer votre fichier](/retain/direct-mail/prepare-file).
+
 ### Valider le BAT
 
 Vérifiez le [BAT](/glossary#bat) (bon à tirer, la maquette finale) sur de vraies lignes de votre fichier : adresse, prénom, code promo. Scannez le QR code et contrôlez la page affichée.

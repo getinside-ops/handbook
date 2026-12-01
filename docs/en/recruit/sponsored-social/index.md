@@ -62,6 +62,17 @@ See the [Social Ads guide on the Monetize side](/en/monetize/sponsored-social/).
   </div>
 </div>
 
+## Access sharing and authorizations
+
+To amplify a post, getinside needs an authorization granted by the partner brand's account.
+
+- **Instagram and Facebook:** on the post, turn on **"Paid partnership"** and **"Allow brand partner to boost"**.
+- **TikTok:** the partner brand generates an **ad authorization** (code valid for 60 days) in its account settings and sends it to getinside through the messaging. Without this code, the campaign does not start.
+
+## Editorial approval
+
+Nothing is published without agreement. The partner brand reviews the content and keeps control over what appears on its account. Allow one round of approval before the publication date. getinside coordinates the exchanges and sends you a preview.
+
 ## Formats and specifications
 
 | Format | Dimensions | Recommendation |

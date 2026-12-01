@@ -50,3 +50,25 @@ Une bannière à fond blanc se fond dans l'email. Ajoutez une **bordure grise de
 :::tip Lisibilité mobile
 Sur mobile, une bannière 600 px est réduite à ~350 px de large. Évitez les polices fines ou petites : **minimum recommandé 16 px**.
 :::
+
+## Écrans haute densité (retina)
+
+Exportez la bannière au double de sa taille d'affichage, par exemple 1200 × 300 px pour une bannière de 600 × 150 px. Affichez-la à la taille nominale. L'image reste nette sur les écrans haute densité. Le poids maximum reste de 150 Ko : compressez en conséquence.
+
+## Zone de sécurité et zone cliquable
+
+- **Zone de sécurité :** gardez le texte et le logo à au moins 10 px des bords. Certains clients mail recadrent légèrement.
+- **Zone cliquable :** toute la bannière est cliquable et renvoie vers la même URL de destination. Ne placez pas plusieurs liens dans une même bannière.
+- **Bouton :** si le call-to-action est un bouton dessiné dans l'image, faites-le d'au moins 44 px de haut pour qu'il reste lisible au doigt.
+
+## Mode sombre
+
+Certains clients mail inversent ou assombrissent les couleurs. Pour éviter une bannière illisible :
+
+- utilisez un PNG avec fond plein plutôt qu'un fond transparent ;
+- évitez le texte noir sur fond transparent ;
+- testez la bannière en mode clair et en mode sombre avant l'envoi.
+
+## Texte alternatif
+
+Beaucoup de clients mail bloquent les images par défaut. Fournissez un texte alternatif court (60 caractères maximum) qui porte l'offre, par exemple *« 20 € offerts sur votre première commande »*. Sans lui, la bannière apparaît vide.

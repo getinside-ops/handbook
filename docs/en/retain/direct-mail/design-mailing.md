@@ -63,6 +63,13 @@ Each personalized element of the visual matches a column in your file.
 - **Unique QR code:** one QR code per recipient. getinside creates the list of unique URLs, you do not generate the QR codes.
 - **Unique promo code:** a different discount code for each recipient. You create one code per recipient in your store or CRM (many tools do it in bulk), then add them to the file in a dedicated column before sending it. getinside does not generate them.
 
+### Compliance and postal readability
+
+- **Address:** it is printed on the envelope, not on the letter. Do not reproduce it in the creative.
+- **Opt-out:** the right to object must stay simple to exercise. Reuse the method stated in your setup.
+- **Mentions:** offer, validity period and conditions readable, with no tiny type.
+- **Returned mail (NPAI):** a clean file limits returns. Check addresses before sending, see [prepare your file](/en/retain/direct-mail/prepare-file).
+
 ### Approve the proof
 
 Check the [proof](/en/glossary#bat) (the final mockup) on real rows from your file: address, first name, promo code. Scan the QR code and check the page that opens.

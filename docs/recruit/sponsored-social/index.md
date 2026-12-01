@@ -62,6 +62,17 @@ Consultez le [guide Social Ads côté Monétiser](/monetize/sponsored-social/).
   </div>
 </div>
 
+## Partage d'accès et autorisations
+
+Pour amplifier un post, getinside a besoin d'une autorisation donnée par le compte de la marque partenaire.
+
+- **Instagram et Facebook :** sur le post, activez **« Partenariat rémunéré »** et **« Autoriser le partenaire de marque à booster »**.
+- **TikTok :** la marque partenaire génère une **autorisation de publicité** (code valable 60 jours) dans les paramètres de son compte et la transmet à getinside via la messagerie. Sans ce code, la campagne ne démarre pas.
+
+## Validation éditoriale
+
+Rien n'est publié sans accord. La marque partenaire relit le contenu et garde la main sur ce qui paraît sur son compte. Prévoyez un aller-retour de validation avant la date de publication. getinside coordonne les échanges et vous envoie un aperçu.
+
 ## Formats et spécifications
 
 | Format | Dimensions | Recommandation |

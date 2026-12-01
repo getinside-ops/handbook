@@ -50,3 +50,25 @@ A banner with a white background blends into the email. Add a **1 px gray border
 :::tip Mobile readability
 On mobile, a 600 px banner is reduced to ~350 px wide. Avoid thin or small fonts: **recommended minimum 16 px**.
 :::
+
+## High-density (retina) screens
+
+Export the banner at twice its display size, for example 1200 × 300 px for a 600 × 150 px banner. Display it at its nominal size. The image stays sharp on high-density screens. The maximum weight stays at 150 KB: compress accordingly.
+
+## Safe zone and clickable area
+
+- **Safe zone:** keep text and logo at least 10 px from the edges. Some mail clients crop slightly.
+- **Clickable area:** the whole banner is clickable and points to the same destination URL. Do not place several links in one banner.
+- **Button:** if the call-to-action is a button drawn in the image, make it at least 44 px tall so it stays easy to tap.
+
+## Dark mode
+
+Some mail clients invert or darken colors. To avoid an unreadable banner:
+
+- use a PNG with a solid background rather than a transparent one;
+- avoid black text on a transparent background;
+- test the banner in light and dark mode before sending.
+
+## Alternative text
+
+Many mail clients block images by default. Provide a short alt text (60 characters maximum) that carries the offer, for example *"20€ off your first order"*. Without it, the banner appears empty.
