@@ -65,6 +65,6 @@ Contact the Studio: **[studio@getinside.fr](https://lp.getinside.fr/meetings/ben
 
 ## Inspirations & Achievements
 
-<a href="https://docs.google.com/presentation/d/1pHOKuOtkHXMaKd0qxng7XgF4oS-cjOBe9EtF3b-6XzU/edit" target="_blank" class="btn btn-primary">The Inspiration Book ↗</a>
+<a href="https://docs.google.com/presentation/d/1RyaL4jWosPi4_xXpgvCKxgC5ZEyxbi4n7uLNyANY5vw/edit" target="_blank" class="btn btn-primary">The Inspiration Book ↗</a>
 
 <a href="case-studies/" class="btn btn-outline">Customer Success (KPIs) →</a>

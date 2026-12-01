@@ -65,6 +65,6 @@ Contactez le Studio : **[studio@getinside.fr](https://lp.getinside.fr/meetings/b
 
 ## Inspirations & Réalisations
 
-<a href="https://docs.google.com/presentation/d/1pHOKuOtkHXMaKd0qxng7XgF4oS-cjOBe9EtF3b-6XzU/edit" target="_blank" class="btn btn-primary">Le Book d'Inspirations ↗</a>
+<a href="https://docs.google.com/presentation/d/1RyaL4jWosPi4_xXpgvCKxgC5ZEyxbi4n7uLNyANY5vw/edit" target="_blank" class="btn btn-primary">Le Book d'Inspirations ↗</a>
 
 <a href="case-studies/" class="btn btn-outline">Succès Clients (KPIs) →</a>

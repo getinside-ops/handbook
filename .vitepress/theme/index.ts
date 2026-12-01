@@ -15,6 +15,7 @@ import GiStat from './components/GiStat.vue'
 import GiSchema from './components/GiSchema.vue'
 import GiFlow from './components/GiFlow.vue'
 import GiPelican from './components/GiPelican.vue'
+import GiDeck from './components/GiDeck.vue'
 import GiIcon from './components/GiIcon.vue'
 import GiSidebarHead from './components/GiSidebarHead.vue'
 
@@ -34,6 +35,7 @@ export default {
     app.component('GiFlow', GiFlow)
     app.component('GiPelican', GiPelican)
     app.component('GiIcon', GiIcon)
+    app.component('GiDeck', GiDeck)
   },
   setup() {
     const route = useRoute()
