@@ -76,10 +76,10 @@ Le fichier contient des données personnelles : ne l'envoyez jamais en pièce jo
 
 1. getinside fournit une URL de dépôt sécurisé et le nom du fichier à utiliser. Le fichier déposé doit porter exactement ce nom, sinon il ne sera pas pris en compte.
 2. Déposez votre base depuis cette interface. Une fois déposé, le fichier n'est ni consultable ni téléchargeable, y compris par getinside.
-3. Il est supprimé après la production, généralement 48 heures à 15 jours après le dépôt.
+3. Il est conservé le temps de la production et du suivi des plis non distribués, puis supprimé.
 
 ## Plis non distribués
 
-Ils reviennent en CSV, avec l'identifiant du destinataire et le motif. Premiers retours quelques jours après le dépôt, quasi-totalité environ un mois après : mettez votre base à jour.
+Ils reviennent en CSV, avec l'identifiant du destinataire et le motif. Premiers retours environ une semaine après le dépôt, derniers jusqu'à deux mois après : mettez votre base à jour.
 
 **Étape suivante :** [concevez votre courrier](/retain/direct-mail/design-mailing).

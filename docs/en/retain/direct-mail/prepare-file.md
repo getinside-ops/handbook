@@ -76,10 +76,10 @@ The file contains personal data: never send it as an attachment to an unprotecte
 
 1. getinside gives you the link to a secure web interface and the file name (your operation code).
 2. Upload your database from this interface. Once uploaded, the file can be neither viewed nor downloaded, including by getinside.
-3. It is deleted after production, usually 48 hours to 15 days after upload.
+3. It is kept for production and for tracking undelivered mail, then deleted.
 
 ## Undelivered mail
 
-It comes back as a CSV file, with the recipient's identifier and the reason. First returns arrive a few days after upload, almost all about a month later: update your database.
+It comes back as a CSV file, with the recipient's identifier and the reason. First returns arrive about a week after drop-off, the last up to two months later: update your database.
 
 **Next step:** [design your mailing](/en/retain/direct-mail/design-mailing).
