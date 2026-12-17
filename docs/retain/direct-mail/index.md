@@ -18,7 +18,7 @@ Un support imprimé adressé nommément au client, dans sa boîte aux lettres. V
 
 ::: tip En bref
 - Ciblez vos [churners](/glossary#churner) (inactifs e-mail) avec un courrier personnalisé et une offre dédiée.
-- Vous fournissez le fichier, getinside nettoie les adresses, imprime et poste en 9 à 13 jours ouvrés.
+- Vous fournissez le fichier, getinside nettoie les adresses, imprime et poste chaque semaine : comptez environ 10 jours ouvrés jusqu'à la boîte aux lettres.
 :::
 
 ## Ce qu'il vous faut
@@ -63,7 +63,7 @@ Une base clients établie, avec des relances e-mail en place, et un fichier d'au
   <div class="gi-step-num">5</div>
   <div class="gi-step-body">
     <h3>Impression et envoi</h3>
-    <p>getinside imprime et poste avec ses partenaires : 9 à 13 jours ouvrés (lundi au vendredi, hors jours fériés) entre un fichier conforme et la boîte aux lettres.</p>
+    <p>getinside imprime et poste avec ses partenaires, une fois par semaine. Un BAT validé et un fichier conforme le mercredi soir au plus tard partent en production pour un dépôt à La Poste le lundi suivant : environ 10 jours ouvrés (lundi au vendredi, hors jours fériés) jusqu'à la boîte aux lettres. Passé le mercredi soir, la campagne part la semaine suivante.</p>
   </div>
 </div>
 
@@ -100,7 +100,7 @@ RGPD fondé sur l'[intérêt légitime](/glossary#interet-legitime), avec droit 
 - Répondez aux demandes d'exercice des droits sous un mois.
 - Conservez la trace des oppositions : la CNIL recommande au moins 3 ans.
 
-Notre partenaire d'impression traite votre fichier sous un contrat de sous-traitance conforme à l'article 28 du RGPD. Le fichier est supprimé après la production, généralement entre 48 heures et 15 jours après le dépôt.
+Notre partenaire d'impression traite votre fichier sous un contrat de sous-traitance conforme à l'article 28 du RGPD. Le fichier est conservé le temps de la production et du suivi des plis non distribués, puis supprimé.
 
 ::: details Toucher les clients d'une autre marque
 Vous pouvez aussi écrire aux clients d'une autre marque. Cette marque dépose ses contacts sur un serveur sécurisé de notre partenaire d'impression, sans accès pour getinside. Vous fournissez la création. Ce parcours n'est pas encore une offre standard : parlez-en à notre équipe.
@@ -113,7 +113,7 @@ Tous les courriers partent sous la même enveloppe blanche, avec la même finiti
 :::
 
 ::: details Que deviennent les plis non distribués ?
-Ils remontent dès quelques jours après le dépôt, la quasi-totalité environ un mois après. Vous recevez un CSV avec l'identifiant du destinataire et le motif de non-distribution.
+Les premiers reviennent environ une semaine après le dépôt, les derniers jusqu'à deux mois après. Vous recevez un CSV avec l'identifiant du destinataire et le motif de non-distribution.
 :::
 
 Pour insérer une offre dédiée dans chaque colis livré, voir l'[insertion colis](/recruit/sponsored-mail/).

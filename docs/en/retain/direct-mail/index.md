@@ -18,7 +18,7 @@ A printed piece addressed to the customer by name, delivered to their mailbox. Y
 
 ::: tip In short
 - Target your [churners](/en/glossary#churner) (email-inactive customers) with a personalized mailing and a dedicated offer.
-- You supply the file, getinside cleans the addresses, prints and posts in 9 to 13 business days.
+- You supply the file, getinside cleans the addresses, prints and posts every week: allow about 10 business days to the mailbox.
 :::
 
 ## What you need
@@ -63,7 +63,7 @@ An established customer base with email follow-ups in place, and a file of at le
   <div class="gi-step-num">5</div>
   <div class="gi-step-body">
     <h3>Printing and posting</h3>
-    <p>getinside prints and posts with its partners: 9 to 13 business days (Monday to Friday, excluding public holidays) between a compliant file and the mailbox.</p>
+    <p>getinside prints and posts with its partners once a week. An approved proof and a compliant file by Wednesday evening go into production for drop-off at La Poste the following Monday: about 10 business days (Monday to Friday, excluding public holidays) to the mailbox. After Wednesday evening, the campaign goes out the following week.</p>
   </div>
 </div>
 
@@ -100,7 +100,7 @@ GDPR processing based on [legitimate interest](/en/glossary#legitimate-interest)
 - Answer requests to exercise rights within one month.
 - Keep a record of objections: the CNIL recommends at least 3 years.
 
-Our printing partner processes your file under a processing agreement compliant with GDPR Article 28. The file is deleted after production, usually 48 hours to 15 days after upload.
+Our printing partner processes your file under a processing agreement compliant with GDPR Article 28. The file is kept for production and for tracking undelivered mail, then deleted.
 
 ::: details Reaching another brand's customers
 You can also write to another brand's customers. That brand uploads its contacts to a secure server at our printing partner, with no access for getinside. You supply the creative. This route is not yet a standard offer: talk to our team.
@@ -113,7 +113,7 @@ Every mailing goes out in the same white envelope with the same finishing. This 
 :::
 
 ::: details What happens to undelivered mail?
-It comes back from a few days after upload, almost all of it about a month later. You receive a CSV with the recipient's identifier and the reason for non-delivery.
+The first items come back about a week after drop-off, the last up to two months later. You receive a CSV with the recipient's identifier and the reason for non-delivery.
 :::
 
 To put a dedicated offer in every parcel shipped, see [parcel inserts](/en/recruit/sponsored-mail/).
